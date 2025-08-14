@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>गणपती मंडळ नोंदणी</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+    <div class="card">
+        <h1>नोंदणी</h1>
+        <input id="regName" type="text" placeholder="तुमचं नाव" />
+        <input id="regPhone" type="tel" placeholder="मोबाईल नंबर (ऐच्छिक)" />
+        <button id="registerBtn">नोंदणी पूर्ण करा</button>
+    </div>
+    <div class="timer-section" style="display:none;">
+        <h2>तुमचा वेळ</h2>
+        <p id="timerDisplay">00:00:00</p>
+        <button id="stopBtn">थांबवा</button>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
